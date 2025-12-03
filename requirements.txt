@@ -1,0 +1,3 @@
+psycopg[binary,pool]
+pytest
+pytest-asyncio
